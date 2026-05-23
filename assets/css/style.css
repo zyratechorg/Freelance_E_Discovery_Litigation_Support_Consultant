@@ -40,7 +40,7 @@ h4,
 h5,
 h6 {
     font-family: 'Manrope', sans-serif;
-    font-weight: 700;
+    font-weight: 500;
     color: var(--primary);
     line-height: 1.2;
 }
@@ -262,7 +262,7 @@ img {
     padding: 6px 12px;
     border-radius: 4px;
     font-size: 0.8rem;
-    font-weight: 700;
+    font-weight: 500;
     text-transform: uppercase;
     display: inline-block;
     margin-bottom: 20px;
@@ -721,7 +721,7 @@ footer {
 
     header[style*="padding: 140px"],
     section[style*="padding-top: 140px"] {
-        padding-top: 80px !important;
+        padding-top: 120px !important;
     }
 
     section[style*="padding: 140px"] {
